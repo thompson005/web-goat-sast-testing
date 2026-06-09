@@ -1,0 +1,17 @@
+# Local override with injected secrets (synthetic test credentials only)
+version: "3.8"
+services:
+  webgoat:
+    environment:
+      - AWS_ACCESS_KEY_ID=AKIA4C2WZMJTQXQRMO4O
+      - AWS_SECRET_ACCESS_KEY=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
+      - STRIPE_SECRET_KEY=sk_live_mFVvYhMhLcfnr6dj5Khv6qvc
+      - HEROKU_API_KEY=6a00aff9-fd30-1336-d107-581f35d63097
+      - AZURE_CLIENT_SECRET=yCkrnznwZBq7t18mOSQ8RgsNwcjsFabI8w-.xYD7
+      - AZURE_TENANT_ID=72f988bf-86f1-41af-91ab-2d7cd011db47
+      - MAILGUN_API_KEY=key-797e8aea7339fb378ddc9b37c78f1f6f
+  db:
+    image: postgres:16
+    environment:
+      - POSTGRES_USER=webgoat_admin
+      - POSTGRES_PASSWORD=hc0y$%hQNEKsY@zPuZ!ZI7Ff
